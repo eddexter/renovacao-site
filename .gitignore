@@ -1,0 +1,15 @@
+# Hugo
+public/
+resources/
+.hugo_build.lock
+
+# Segredos
+.env*
+*.pem
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+*.log
