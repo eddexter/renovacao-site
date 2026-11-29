@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>{{ partial "head.html" . }}</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="barra">{{ partial "menu.html" . }}</header>
+  <main id="conteudo">{{ block "main" . }}{{ end }}</main>
+  {{ partial "rodape.html" . }}
+</body>
+</html>
