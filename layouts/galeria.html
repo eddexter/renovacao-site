@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="miolo">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{/* As fotos são redimensionadas no build; a saída não leva metadados. */}}
+  {{ with .Resources.ByType "image" }}
+  <ul class="fotos">
+    {{ range . }}
+    {{ $foto := .Resize "800x webp" }}
+    <li><img src="{{ $foto.RelPermalink }}" alt="{{ .Title }}" width="{{ $foto.Width }}" height="{{ $foto.Height }}" loading="lazy"></li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p>As fotos serão publicadas em breve.</p>
+  {{ end }}
+</div>
+{{ end }}

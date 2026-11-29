@@ -1,0 +1,27 @@
+{{ define "main" }}
+<section class="abertura">
+  <img src="{{ "img/escudo.svg" | relURL }}" alt="Escudo do Renovação Futebol e Amigos" width="230" height="349">
+  <div>
+    <h1>Futebol e amigos</h1>
+    <p>{{ site.Params.chamada }}</p>
+    <p class="botoes">
+      <a class="botao" href="{{ "participe/" | relURL }}">Quero participar</a>
+      <a class="botao vazado" href="{{ "agenda/" | relURL }}">Ver agenda</a>
+    </p>
+  </div>
+</section>
+<div class="blocos">
+  <article>
+    <h2>Quando jogamos</h2>
+    {{ with site.Params.agenda }}<p>{{ .dia }}, {{ .hora }}<br>{{ .campo }}</p>{{ end }}
+  </article>
+  <article>
+    <h2>Azul x Vermelho</h2>
+    <p>Um campeonato por mês entre os dois times. <a href="{{ "como-jogamos/" | relURL }}">Como jogamos</a></p>
+  </article>
+  <article>
+    <h2>Galeria</h2>
+    <p><a href="{{ "galeria/" | relURL }}">Fotos do grupo</a></p>
+  </article>
+</div>
+{{ end }}
