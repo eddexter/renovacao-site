@@ -6,7 +6,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 enableRobotsTXT = true
 
 [params]
-description = "Renovação: futebol e amigos."
+description = "Grupo de futebol e amigos. Jogamos todo domingo às 7h em Cosmos. Venha participar."
 chamada = "Texto provisório: uma frase curta sobre o grupo e o que nos reúne."
 instagram = "" # preencher com o endereço do perfil
 
