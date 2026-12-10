@@ -3,6 +3,10 @@ public/
 resources/
 .hugo_build.lock
 
+# Saída das verificações
+out/
+tmp/
+
 # Segredos
 .env*
 *.pem

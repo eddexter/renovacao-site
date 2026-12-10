@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="miolo">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ with site.Params.agenda }}
+  <dl class="ficha">
+    <dt>Dia</dt><dd>{{ .dia }}</dd>
+    <dt>Hora</dt><dd>{{ .hora }}</dd>
+    <dt>Campo</dt><dd>{{ .campo }}</dd>
+    {{ with .endereco }}<dt>Endereço</dt><dd>{{ . }}</dd>{{ end }}
+  </dl>
+  {{ with .mapa }}<p><a href="{{ . }}" rel="noopener noreferrer">Abrir no mapa</a></p>{{ end }}
+  {{ end }}
+</div>
+{{ end }}

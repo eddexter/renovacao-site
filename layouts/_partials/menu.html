@@ -1,0 +1,8 @@
+<nav aria-label="Principal">
+  <ul class="menu">
+    {{ $pagina := . }}
+    {{ range site.Menus.main }}
+    <li><a href="{{ .URL }}"{{ if $pagina.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+    {{ end }}
+  </ul>
+</nav>
