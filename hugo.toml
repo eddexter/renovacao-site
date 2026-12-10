@@ -1,0 +1,48 @@
+baseURL = "https://eddexter.github.io/renovacao-site/"
+locale = "pt-BR"
+defaultContentLanguage = "pt-br"
+title = "Renovação Futebol e Amigos"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[params]
+description = "Renovação: futebol e amigos."
+chamada = "Texto provisório: uma frase curta sobre o grupo e o que nos reúne."
+instagram = "" # preencher com o endereço do perfil
+
+# Preencher. "endereco" e "mapa" são opcionais.
+[params.agenda]
+dia = "Dia a definir"
+hora = "horário a definir"
+campo = "Campo a definir"
+endereco = ""
+mapa = ""
+
+[[menus.main]]
+name = "Início"
+pageRef = "/"
+weight = 1
+[[menus.main]]
+name = "O grupo"
+pageRef = "/o-grupo"
+weight = 2
+[[menus.main]]
+name = "Como jogamos"
+pageRef = "/como-jogamos"
+weight = 3
+[[menus.main]]
+name = "Agenda"
+pageRef = "/agenda"
+weight = 4
+[[menus.main]]
+name = "Galeria"
+pageRef = "/galeria"
+weight = 5
+[[menus.main]]
+name = "Estatísticas"
+pageRef = "/estatisticas"
+weight = 6
+[[menus.main]]
+name = "Participe"
+pageRef = "/participe"
+weight = 7
