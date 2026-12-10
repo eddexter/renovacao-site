@@ -1,7 +1,24 @@
 <meta charset="utf-8">
+{{- if hugo.IsProduction }}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+{{- end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ or .Description site.Params.description }}">
 <link rel="icon" href="{{ "img/escudo.svg" | relURL }}" type="image/svg+xml">
 {{ $css := resources.Get "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $desc := or .Description site.Params.description }}
+{{- $titulo := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) }}
+{{- $og := absURL "img/og.png" }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $titulo }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $og }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Escudo do Renovação Futebol e Amigos">
+<meta name="twitter:card" content="summary_large_image">
