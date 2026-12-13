@@ -2,7 +2,9 @@
 title: "Como jogamos"
 ---
 
-Cada jogo é disputado entre dois times: **Azul** e **Vermelho**.
+Todo mês é feita uma escalação entre os mensalistas para dois times: **Azul** e **Vermelho**, buscando além de uma variação nos times mês a mês, também manter um equilíbrio sadio entre as equipes.
+
+A escalação no dia de jogo obedece a ordem de chegada, priorizando os mensalistas, e completando com os visitantes quando necessário.
 
 ## Campeonato do mês
 
@@ -16,4 +18,4 @@ Os resultados de cada mês formam um campeonato.
 
 ## O que registramos
 
-Gols, assistências, cartões (amarelo, azul e vermelho) e os gols sofridos pelos goleiros.
+Gols, assistências, cartões, os gols sofridos pelos goleiros, os goleiros menos vazados e os atletas campeões mais vezes dentro do ano.

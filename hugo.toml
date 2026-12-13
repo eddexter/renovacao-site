@@ -7,16 +7,16 @@ enableRobotsTXT = true
 
 [params]
 description = "Grupo de futebol e amigos. Jogamos todo domingo às 7h em Cosmos. Venha participar."
-chamada = "Texto provisório: uma frase curta sobre o grupo e o que nos reúne."
-instagram = "" # preencher com o endereço do perfil
+chamada = "Fundado em 10 de maio de 2016"
+instagram = "https://www.instagram.com/renovacaofa"
 
 # Preencher. "endereco" e "mapa" são opcionais.
 [params.agenda]
-dia = "Dia a definir"
-hora = "horário a definir"
-campo = "Campo a definir"
-endereco = ""
-mapa = ""
+dia = "Todos os domingos"
+hora = "7h"
+campo = "Arena Quero Quero"
+endereco = "Cosmos, Rio de Janeiro - RJ"
+mapa = "https://maps.app.goo.gl/wgT4wvjJo7mEr3EP7"
 
 [[menus.main]]
 name = "Início"

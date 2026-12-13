@@ -9,7 +9,7 @@
     <dt>Campo</dt><dd>{{ .campo }}</dd>
     {{ with .endereco }}<dt>Endereço</dt><dd>{{ . }}</dd>{{ end }}
   </dl>
-  {{ with .mapa }}<p><a href="{{ . }}" rel="noopener noreferrer">Abrir no mapa</a></p>{{ end }}
+  {{ with .mapa }}<p><a href="{{ . }}" target="_blank" rel="noopener noreferrer">Abrir no mapa</a></p>{{ end }}
   {{ end }}
 </div>
 {{ end }}
