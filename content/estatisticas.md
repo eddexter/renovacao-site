@@ -2,4 +2,4 @@
 title: "Estatísticas"
 ---
 
-Em breve: gols, assistências, goleiros e campeões do Renovação.
+Em breve: gols, assistências e campeões do Renovação.
