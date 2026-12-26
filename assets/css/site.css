@@ -35,6 +35,8 @@ main { flex: 1 0 auto; width: 100%; }
 .ficha dd { margin: 0 0 .75rem; }
 .fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; list-style: none; padding: 0; }
 .fotos img { display: block; width: 100%; }
+.fotos figure { margin: 0; }
+.fotos figcaption { padding-top: .35rem; text-align: center; font-weight: 600; }
 
 .rodape { padding: 1.5rem 1rem; text-align: center; background: var(--marinho); color: var(--branco); font-size: .95rem; }
 .rodape p { margin: 0 0 .25rem; }
