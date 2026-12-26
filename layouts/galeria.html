@@ -5,9 +5,15 @@
   {{/* As fotos são redimensionadas no build; a saída não leva metadados. */}}
   {{ with .Resources.ByType "image" }}
   <ul class="fotos">
-    {{ range . }}
+    {{/* Pelo nome do arquivo (01-, 02-...); sem isso a ordem seguiria o título. */}}
+    {{ range sort . "Name" }}
     {{ $foto := .Resize "800x webp" }}
-    <li><img src="{{ $foto.RelPermalink }}" alt="{{ .Title }}" width="{{ $foto.Width }}" height="{{ $foto.Height }}" loading="lazy"></li>
+    <li>
+      <figure>
+        <img src="{{ $foto.RelPermalink }}" alt="{{ .Title }}" width="{{ $foto.Width }}" height="{{ $foto.Height }}" loading="lazy">
+        <figcaption>{{ .Title }}</figcaption>
+      </figure>
+    </li>
     {{ end }}
   </ul>
   {{ else }}

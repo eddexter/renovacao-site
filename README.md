@@ -28,7 +28,7 @@ O repositório é público e o histórico guarda o arquivo original. Antes do co
 1. confirme a autorização de quem aparece, com atenção a crianças;
 2. reduza a imagem e remova os metadados (EXIF e localização).
 
-Descreva cada foto no `content/galeria/index.md`, pois a descrição vira o texto alternativo:
+As fotos aparecem na ordem do nome do arquivo (`01-`, `02-`...). Descreva cada uma no `content/galeria/index.md`, pois a descrição vira a legenda e o texto alternativo:
 
 ```yaml
 resources:
