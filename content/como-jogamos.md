@@ -18,4 +18,4 @@ Os resultados de cada mês formam um campeonato.
 
 ## O que registramos
 
-Gols, assistências, cartões, os gols sofridos pelos goleiros, os goleiros menos vazados e os atletas campeões mais vezes dentro do ano.
+Gols, assistências, cartões e os atletas campeões mais vezes dentro do ano.
