@@ -28,9 +28,11 @@ hugo server
 A página é montada no build a partir de arquivos JSON: `temporadas.json` lista os anos e `temporada-AAAA.json` traz os rankings e os placares de cada um.
 
 - `data/exemplo/`: dados **fictícios**. Aparecem no `hugo server` e na verificação dos pull requests, nunca no site publicado.
-- `data/publicado/`: dados reais, fora do Git. Enquanto a pasta não existir, o site mostra o texto "Em breve".
+- `data/publicado/`: dados reais, fora do Git. O workflow `Publicar` os busca a cada publicação. Sem nenhuma temporada, o site mostra o texto "Em breve".
 
 Para ver no computador a versão sem dados fictícios: `hugo server --environment production`.
+
+Quando há resultado novo, o `Publicar` é acionado automaticamente. Se ele falhar, o site anterior continua no ar e uma issue avisa o mantenedor.
 
 ## Fotos
 

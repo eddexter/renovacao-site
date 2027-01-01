@@ -1,10 +1,12 @@
 name: Publicar
 
-# Publica o site no GitHub Pages a cada merge na main.
+# Publica o site no GitHub Pages a cada merge na main e quando há estatísticas
+# novas (workflow_dispatch). Os logs são públicos: não mostre dados nem nomes.
 # Os PRs continuam sendo verificados pelo workflow "Verificar", sem publicar.
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -15,7 +17,11 @@ concurrency:
 
 jobs:
   construir:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      id-token: write # entra na AWS sem senha guardada
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -32,6 +38,28 @@ jobs:
           curl -sSfLo "$RUNNER_TEMP/hugo.tar.gz" "https://github.com/gohugoio/hugo/releases/download/v${VERSAO}/hugo_${VERSAO}_linux-amd64.tar.gz"
           echo "${SHA256}  $RUNNER_TEMP/hugo.tar.gz" | sha256sum --check
           tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP" hugo
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ secrets.AWS_PAPEL_SITE }}
+          aws-region: sa-east-1
+          mask-aws-account-id: true
+          output-credentials: true
+          output-env-credentials: false
+        id: aws
+      # Só este passo tem acesso à AWS. Se a leitura falhar, nada é publicado e o
+      # site anterior continua no ar.
+      - name: Buscar as estatísticas
+        env:
+          AWS_ACCESS_KEY_ID: ${{ steps.aws.outputs.aws-access-key-id }}
+          AWS_SECRET_ACCESS_KEY: ${{ steps.aws.outputs.aws-secret-access-key }}
+          AWS_SESSION_TOKEN: ${{ steps.aws.outputs.aws-session-token }}
+          AWS_REGION: sa-east-1
+          BUCKET: ${{ secrets.BUCKET_DADOS }}
+        run: |
+          if ! aws s3 sync "s3://$BUCKET/published/v1/" data/publicado/ --only-show-errors 2>/dev/null || [ ! -s data/publicado/temporadas.json ]; then
+            echo "::error::Não foi possível ler as estatísticas."
+            exit 1
+          fi
       - name: Build
         run: |
           "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out/renovacao-site
@@ -53,3 +81,21 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Quem pede a publicação não fica sabendo se ela falhou. A issue atribuída ao
+  # mantenedor gera um e-mail do GitHub.
+  avisar-falha:
+    needs: [construir, publicar]
+    if: failure()
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DONO: ${{ github.repository_owner }}
+          EXECUCAO: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create --title "A publicação do site falhou" --assignee "$DONO" \
+            --body "O site anterior continua no ar. Execução: $EXECUCAO"
