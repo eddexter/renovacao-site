@@ -31,3 +31,11 @@ jobs:
           "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out/renovacao-site
       - name: HTML e links
         run: go run github.com/wjdp/htmltest@v0.17.0
+      # Repete com os dados fictícios, para conferir a página de estatísticas preenchida.
+      - name: Build e links com as estatísticas de exemplo
+        env:
+          HUGO_PARAMS_ESTATISTICAS: exemplo
+        run: |
+          rm -rf out
+          "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out/renovacao-site
+          go run github.com/wjdp/htmltest@v0.17.0

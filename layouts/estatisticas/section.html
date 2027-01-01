@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="miolo">
+  {{ $anos := slice }}
+  {{ with index hugo.Data site.Params.estatisticas }}{{ $anos = sort .temporadas.temporadas "value" "desc" }}{{ end }}
+  {{ if $anos }}
+    {{ partial "estatisticas/temporada.html" (dict "ano" (int (index $anos 0)) "anos" $anos) }}
+  {{ else }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ end }}
+</div>
+{{ end }}

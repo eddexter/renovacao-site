@@ -1,0 +1,35 @@
+{
+  "versao": 1,
+  "temporada": 2026,
+  "atualizadoEm": "2027-06-07",
+  "artilharia": [
+    {
+      "posicao": 1,
+      "atleta": "Caio",
+      "total": 1
+    }
+  ],
+  "assistencias": [],
+  "titulos": [],
+  "partidas": [
+    {
+      "data": "2026-12-27",
+      "campeonato": "Dezembro 2026",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Caio",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    }
+  ]
+}

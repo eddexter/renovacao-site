@@ -8,6 +8,8 @@ enableRobotsTXT = true
 [params]
 description = "Grupo de futebol e amigos. Jogamos todo domingo às 7h em Cosmos. Venha participar."
 chamada = "Fundado em 10 de maio de 2016"
+# Pasta dentro de data/ com as estatísticas. Sem dados, a página mostra o texto de content/estatisticas/_index.md.
+estatisticas = "publicado"
 instagram = "https://www.instagram.com/renovacaofa"
 
 # Preencher. "endereco" e "mapa" são opcionais.

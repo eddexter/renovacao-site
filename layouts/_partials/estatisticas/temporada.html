@@ -1,0 +1,46 @@
+{{/* Uma temporada inteira. Recebe "ano" e "anos". Os textos do JSON saem sempre como texto, nunca como HTML. */}}
+{{ $ano := .ano }}
+{{ $fonte := site.Params.estatisticas }}
+{{ $t := index hugo.Data $fonte (printf "temporada-%d" $ano) }}
+{{ if not $t }}{{ errorf "estatísticas: falta o arquivo da temporada %d" $ano }}{{ end }}
+{{ if ne (int $t.versao) 1 }}{{ errorf "estatísticas: versão de formato desconhecida na temporada %d" $ano }}{{ end }}
+<h1>Estatísticas {{ $ano }}</h1>
+{{ if eq $fonte "exemplo" }}<p class="aviso">Dados fictícios, só para teste.</p>{{ end }}
+{{ if gt (len .anos) 1 }}
+<nav aria-label="Temporadas">
+  <ul class="anos">
+    {{ range .anos }}
+    <li><a href="{{ printf "estatisticas/%d/" (int .) | relURL }}"{{ if eq (int .) $ano }} aria-current="page"{{ end }}>{{ int . }}</a></li>
+    {{ end }}
+  </ul>
+</nav>
+{{ end }}
+<p>Atualizado em {{ time.Format "2 de January de 2006" $t.atualizadoEm }}.</p>
+
+{{ partial "estatisticas/ranking.html" (dict "titulo" "Artilharia" "unidade" "Gols" "linhas" $t.artilharia "vazio" "Nenhum gol de mensalista nesta temporada.") }}
+{{ partial "estatisticas/ranking.html" (dict "titulo" "Assistências" "unidade" "Assistências" "linhas" $t.assistencias "vazio" "Nenhuma assistência de mensalista nesta temporada.") }}
+{{ partial "estatisticas/ranking.html" (dict "titulo" "Campeões" "unidade" "Títulos" "linhas" $t.titulos "vazio" "Nenhum campeonato encerrado nesta temporada.") }}
+<p class="nota">Os rankings contam só os mensalistas. Os placares mostram todos os autores de gols.</p>
+
+<h2>Placares</h2>
+{{ $partidas := sort $t.partidas "data" "desc" }}
+{{ $campeonatos := slice }}
+{{ range $partidas }}{{ if not (in $campeonatos .campeonato) }}{{ $campeonatos = $campeonatos | append .campeonato }}{{ end }}{{ end }}
+{{ range $i, $nome := $campeonatos }}
+{{ $jogos := where $partidas "campeonato" $nome }}
+<details class="campeonato"{{ if eq $i 0 }} open{{ end }}>
+  <summary>{{ $nome }} <span>{{ len $jogos }} {{ cond (eq (len $jogos) 1) "jogo" "jogos" }}</span></summary>
+  <ul class="jogos">
+    {{ range $jogos }}
+    <li>
+      <p class="data"><time datetime="{{ .data }}">{{ time.Format "2 de January" .data }}</time></p>
+      <p class="placar"><span class="azul">Azul</span> <strong>{{ int .azul.gols }} x {{ int .vermelho.gols }}</strong> <span class="vermelho">Vermelho</span></p>
+      {{ partial "estatisticas/autores.html" (dict "time" "Azul" "lado" .azul) }}
+      {{ partial "estatisticas/autores.html" (dict "time" "Vermelho" "lado" .vermelho) }}
+    </li>
+    {{ end }}
+  </ul>
+</details>
+{{ else }}
+<p>Nenhum jogo nesta temporada.</p>
+{{ end }}

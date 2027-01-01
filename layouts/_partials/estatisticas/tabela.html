@@ -1,0 +1,15 @@
+{{/* A barra é só apoio visual: o número está escrito ao lado. A largura vai no SVG porque a CSP bloqueia estilo no HTML. */}}
+{{ $maximo := .maximo }}
+<table class="ranking">
+  <caption>{{ .titulo }}</caption>
+  <thead><tr><th scope="col">Pos.</th><th scope="col">Atleta</th><th scope="col">{{ .unidade }}</th></tr></thead>
+  <tbody>
+    {{ range .linhas }}
+    <tr>
+      <td>{{ int .posicao }}º</td>
+      <th scope="row">{{ .atleta }}<svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{{ math.Round (div (mul 100.0 .total) $maximo) }}" height="1"/></svg></th>
+      <td>{{ int .total }}</td>
+    </tr>
+    {{ end }}
+  </tbody>
+</table>
