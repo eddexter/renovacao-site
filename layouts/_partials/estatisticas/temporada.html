@@ -28,8 +28,9 @@
 {{ range $partidas }}{{ if not (in $campeonatos .campeonato) }}{{ $campeonatos = $campeonatos | append .campeonato }}{{ end }}{{ end }}
 {{ range $i, $nome := $campeonatos }}
 {{ $jogos := where $partidas "campeonato" $nome }}
+{{/* "2027-01 Janeiro de 2027" vira "Janeiro de 2027": o prefixo só serve para ordenar na Salesforce. */}}
 <details class="campeonato"{{ if eq $i 0 }} open{{ end }}>
-  <summary>{{ $nome }} <span>{{ len $jogos }} {{ cond (eq (len $jogos) 1) "jogo" "jogos" }}</span></summary>
+  <summary>{{ replaceRE `^\d{4}-\d{2}\s+` "" $nome }} <span>{{ len $jogos }} {{ cond (eq (len $jogos) 1) "jogo" "jogos" }}</span></summary>
   <ul class="jogos">
     {{ range $jogos }}
     <li>
