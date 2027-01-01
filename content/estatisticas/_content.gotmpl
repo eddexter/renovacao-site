@@ -1,0 +1,11 @@
+{{/* Cria uma página por temporada: /estatisticas/2027/ etc. */}}
+{{ with index hugo.Data site.Params.estatisticas }}
+  {{ range .temporadas.temporadas }}
+    {{ $ano := int . }}
+    {{ $.AddPage (dict
+      "path" (string $ano)
+      "title" (printf "Estatísticas %d" $ano)
+      "params" (dict "temporada" $ano)
+    ) }}
+  {{ end }}
+{{ end }}

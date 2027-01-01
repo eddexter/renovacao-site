@@ -20,6 +20,17 @@ hugo server
 | Frase inicial, agenda e Instagram | `hugo.toml` |
 | Layout e cores | `layouts/` e `assets/css/site.css` |
 | Fotos | `content/galeria/` |
+| Página de estatísticas | `layouts/estatisticas/` e `layouts/_partials/estatisticas/` |
+| Texto enquanto não há estatísticas | `content/estatisticas/_index.md` |
+
+## Estatísticas
+
+A página é montada no build a partir de arquivos JSON: `temporadas.json` lista os anos e `temporada-AAAA.json` traz os rankings e os placares de cada um.
+
+- `data/exemplo/`: dados **fictícios**. Aparecem no `hugo server` e na verificação dos pull requests, nunca no site publicado.
+- `data/publicado/`: dados reais, fora do Git. Enquanto a pasta não existir, o site mostra o texto "Em breve".
+
+Para ver no computador a versão sem dados fictícios: `hugo server --environment production`.
 
 ## Fotos
 

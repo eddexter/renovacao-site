@@ -1,0 +1,8 @@
+{{ $nomes := slice }}
+{{ range .lado.autores }}
+  {{ $nomes = $nomes | append (cond (gt (int .gols) 1) (printf "%s (%d)" .atleta (int .gols)) .atleta) }}
+{{ end }}
+{{ with int .lado.golsSemAutor }}
+  {{ $nomes = $nomes | append (cond (eq . 1) "1 gol sem autor registrado" (printf "%d gols sem autor registrado" .)) }}
+{{ end }}
+{{ with $nomes }}<p class="autores">{{ $.time }}: {{ delimit . ", " }}</p>{{ end }}
