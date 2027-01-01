@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="miolo">
+  {{ $dados := index hugo.Data site.Params.estatisticas }}
+  {{ partial "estatisticas/temporada.html" (dict "ano" .Params.temporada "anos" (sort $dados.temporadas.temporadas "value" "desc")) }}
+</div>
+{{ end }}

@@ -1,0 +1,15 @@
+{{/* Mostra os 10 primeiros; o resto fica recolhido. */}}
+{{ $limite := 10 }}
+<h2>{{ .titulo }}</h2>
+{{ with .linhas }}
+{{ $maximo := int (index . 0).total }}
+{{ partial "estatisticas/tabela.html" (dict "titulo" $.titulo "unidade" $.unidade "linhas" (first $limite .) "maximo" $maximo) }}
+{{ with after $limite . }}
+<details class="resto">
+  <summary>Ver mais {{ len . }}</summary>
+  {{ partial "estatisticas/tabela.html" (dict "titulo" (printf "%s, continuação" $.titulo) "unidade" $.unidade "linhas" . "maximo" $maximo) }}
+</details>
+{{ end }}
+{{ else }}
+<p>{{ .vazio }}</p>
+{{ end }}

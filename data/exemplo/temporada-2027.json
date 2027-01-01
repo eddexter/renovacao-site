@@ -1,0 +1,878 @@
+{
+  "versao": 1,
+  "temporada": 2027,
+  "atualizadoEm": "2027-06-07",
+  "artilharia": [
+    {
+      "posicao": 1,
+      "atleta": "Russo",
+      "total": 11
+    },
+    {
+      "posicao": 1,
+      "atleta": "Zé",
+      "total": 11
+    },
+    {
+      "posicao": 3,
+      "atleta": "Pelezinho",
+      "total": 8
+    },
+    {
+      "posicao": 4,
+      "atleta": "Juca",
+      "total": 6
+    },
+    {
+      "posicao": 5,
+      "atleta": "Caio",
+      "total": 5
+    },
+    {
+      "posicao": 5,
+      "atleta": "Lelê",
+      "total": 5
+    },
+    {
+      "posicao": 7,
+      "atleta": "Beto",
+      "total": 4
+    },
+    {
+      "posicao": 7,
+      "atleta": "Binho",
+      "total": 4
+    },
+    {
+      "posicao": 7,
+      "atleta": "Dé",
+      "total": 4
+    },
+    {
+      "posicao": 10,
+      "atleta": "Beto",
+      "total": 3
+    },
+    {
+      "posicao": 10,
+      "atleta": "Nino",
+      "total": 3
+    },
+    {
+      "posicao": 10,
+      "atleta": "Tatu",
+      "total": 3
+    },
+    {
+      "posicao": 13,
+      "atleta": "Canhota",
+      "total": 2
+    },
+    {
+      "posicao": 14,
+      "atleta": "Ávila",
+      "total": 1
+    },
+    {
+      "posicao": 14,
+      "atleta": "Gringo",
+      "total": 1
+    },
+    {
+      "posicao": 14,
+      "atleta": "Marcão do Gol",
+      "total": 1
+    }
+  ],
+  "assistencias": [
+    {
+      "posicao": 1,
+      "atleta": "Tatu",
+      "total": 5
+    },
+    {
+      "posicao": 2,
+      "atleta": "Beto",
+      "total": 4
+    },
+    {
+      "posicao": 2,
+      "atleta": "Binho",
+      "total": 4
+    },
+    {
+      "posicao": 2,
+      "atleta": "Gringo",
+      "total": 4
+    },
+    {
+      "posicao": 5,
+      "atleta": "Caio",
+      "total": 3
+    },
+    {
+      "posicao": 5,
+      "atleta": "Canhota",
+      "total": 3
+    },
+    {
+      "posicao": 5,
+      "atleta": "Zé",
+      "total": 3
+    },
+    {
+      "posicao": 8,
+      "atleta": "Ávila",
+      "total": 2
+    },
+    {
+      "posicao": 8,
+      "atleta": "Beto",
+      "total": 2
+    },
+    {
+      "posicao": 8,
+      "atleta": "Lelê",
+      "total": 2
+    },
+    {
+      "posicao": 8,
+      "atleta": "Marcão do Gol",
+      "total": 2
+    },
+    {
+      "posicao": 8,
+      "atleta": "Pelezinho",
+      "total": 2
+    },
+    {
+      "posicao": 8,
+      "atleta": "Russo",
+      "total": 2
+    },
+    {
+      "posicao": 14,
+      "atleta": "Dé",
+      "total": 1
+    },
+    {
+      "posicao": 14,
+      "atleta": "Juca",
+      "total": 1
+    },
+    {
+      "posicao": 14,
+      "atleta": "Nino",
+      "total": 1
+    }
+  ],
+  "titulos": [
+    {
+      "posicao": 1,
+      "atleta": "Beto",
+      "total": 4
+    },
+    {
+      "posicao": 1,
+      "atleta": "Lelê",
+      "total": 4
+    },
+    {
+      "posicao": 3,
+      "atleta": "Binho",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Caio",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Dé",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Nino",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Pelezinho",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Russo",
+      "total": 3
+    },
+    {
+      "posicao": 3,
+      "atleta": "Zé",
+      "total": 3
+    },
+    {
+      "posicao": 10,
+      "atleta": "Ávila",
+      "total": 2
+    },
+    {
+      "posicao": 10,
+      "atleta": "Beto",
+      "total": 2
+    },
+    {
+      "posicao": 10,
+      "atleta": "Canhota",
+      "total": 2
+    },
+    {
+      "posicao": 10,
+      "atleta": "Gringo",
+      "total": 2
+    },
+    {
+      "posicao": 10,
+      "atleta": "Tatu",
+      "total": 2
+    },
+    {
+      "posicao": 15,
+      "atleta": "Marcão do Gol",
+      "total": 1
+    }
+  ],
+  "partidas": [
+    {
+      "data": "2027-01-03",
+      "campeonato": "Janeiro 2027",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Pelezinho",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-01-10",
+      "campeonato": "Janeiro 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 1
+          },
+          {
+            "atleta": "Russo",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-01-17",
+      "campeonato": "Janeiro 2027",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-01-24",
+      "campeonato": "Janeiro 2027",
+      "azul": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Pelezinho",
+            "gols": 2
+          }
+        ],
+        "golsSemAutor": 2
+      }
+    },
+    {
+      "data": "2027-01-31",
+      "campeonato": "Janeiro 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 1
+          },
+          {
+            "atleta": "Duda",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Canhota",
+            "gols": 1
+          },
+          {
+            "atleta": "Lelê",
+            "gols": 1
+          },
+          {
+            "atleta": "Russo",
+            "gols": 1
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-02-07",
+      "campeonato": "Fevereiro 2027",
+      "azul": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Nino",
+            "gols": 1
+          },
+          {
+            "atleta": "Tatu",
+            "gols": 1
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 1
+      },
+      "vermelho": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Russo",
+            "gols": 2
+          },
+          {
+            "atleta": "Pelezinho",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-02-14",
+      "campeonato": "Fevereiro 2027",
+      "azul": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Caio",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Russo",
+            "gols": 1
+          },
+          {
+            "atleta": "Tatu",
+            "gols": 1
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-02-21",
+      "campeonato": "Fevereiro 2027",
+      "azul": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Caio",
+            "gols": 2
+          },
+          {
+            "atleta": "Russo",
+            "gols": 2
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Juca",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-02-28",
+      "campeonato": "Fevereiro 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Juca",
+            "gols": 1
+          },
+          {
+            "atleta": "Russo",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-03-07",
+      "campeonato": "Março 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Zé",
+            "gols": 2
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 1
+          },
+          {
+            "atleta": "Binho",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-03-14",
+      "campeonato": "Março 2027",
+      "azul": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Dé",
+            "gols": 2
+          },
+          {
+            "atleta": "Ávila",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Nino",
+            "gols": 2
+          },
+          {
+            "atleta": "Caio",
+            "gols": 1
+          },
+          {
+            "atleta": "Russo",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-03-21",
+      "campeonato": "Março 2027",
+      "azul": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Pelezinho",
+            "gols": 2
+          },
+          {
+            "atleta": "Dé",
+            "gols": 1
+          },
+          {
+            "atleta": "Gringo",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-03-28",
+      "campeonato": "Março 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Canhota",
+            "gols": 1
+          },
+          {
+            "atleta": "Pelezinho",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-04-04",
+      "campeonato": "Abril 2027",
+      "azul": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Russo",
+            "gols": 2
+          },
+          {
+            "atleta": "Marcão do Gol",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Binho",
+            "gols": 1
+          },
+          {
+            "atleta": "Fumaça",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-04-11",
+      "campeonato": "Abril 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 2
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-04-18",
+      "campeonato": "Abril 2027",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Binho",
+            "gols": 1
+          },
+          {
+            "atleta": "Caio",
+            "gols": 1
+          },
+          {
+            "atleta": "Juca",
+            "gols": 1
+          },
+          {
+            "atleta": "Pelezinho",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-04-25",
+      "campeonato": "Abril 2027",
+      "azul": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Fumaça",
+            "gols": 1
+          },
+          {
+            "atleta": "Lelê",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-05-02",
+      "campeonato": "Maio 2027",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-05-09",
+      "campeonato": "Maio 2027",
+      "azul": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Lelê",
+            "gols": 2
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 3,
+        "autores": [
+          {
+            "atleta": "Dé",
+            "gols": 1
+          },
+          {
+            "atleta": "Juca",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 1
+      }
+    },
+    {
+      "data": "2027-05-16",
+      "campeonato": "Maio 2027",
+      "azul": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Duda",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 4,
+        "autores": [
+          {
+            "atleta": "Binho",
+            "gols": 1
+          },
+          {
+            "atleta": "Lelê",
+            "gols": 1
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 1
+      }
+    },
+    {
+      "data": "2027-05-23",
+      "campeonato": "Maio 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Duda",
+            "gols": 1
+          },
+          {
+            "atleta": "Tatu",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Juca",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-05-30",
+      "campeonato": "Maio 2027",
+      "azul": {
+        "gols": 0,
+        "autores": [],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 1,
+        "autores": [
+          {
+            "atleta": "Fumaça",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    },
+    {
+      "data": "2027-06-06",
+      "campeonato": "Junho 2027",
+      "azul": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Beto",
+            "gols": 1
+          },
+          {
+            "atleta": "Duda",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      },
+      "vermelho": {
+        "gols": 2,
+        "autores": [
+          {
+            "atleta": "Juca",
+            "gols": 1
+          },
+          {
+            "atleta": "Zé",
+            "gols": 1
+          }
+        ],
+        "golsSemAutor": 0
+      }
+    }
+  ]
+}

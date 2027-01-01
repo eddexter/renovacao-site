@@ -7,6 +7,9 @@ resources/
 out/
 tmp/
 
+# Estatísticas reais: baixadas na hora do build, nunca no Git
+data/publicado/
+
 # Segredos
 .env*
 *.pem
