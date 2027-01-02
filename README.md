@@ -2,7 +2,7 @@
 
 Site estático do Renovação FA, grupo de futebol.
 
-**No ar:** <https://eddexter.github.io/renovacao-site/>. Cada merge na `main` publica o site.
+**No ar:** <https://renovacaofa.com.br/>. Cada merge na `main` publica o site.
 
 ## Rodar localmente
 
