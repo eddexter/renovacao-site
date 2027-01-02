@@ -1,0 +1,6 @@
+{{- /* Só no site publicado, para não contar os testes locais. */}}
+{{- if hugo.IsProduction }}
+{{- with site.Params.medicao }}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{{ dict "token" . | jsonify }}"></script>
+{{- end }}
+{{- end }}
