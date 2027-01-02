@@ -1,6 +1,13 @@
 <meta charset="utf-8">
 {{- if hugo.IsProduction }}
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+{{- /* Os dois endereços da Cloudflare são da medição de visitas (medicao.html). */}}
+{{- $script := "'self'" }}
+{{- $envio := "'none'" }}
+{{- if site.Params.medicao }}
+{{- $script = "'self' https://static.cloudflareinsights.com/beacon.min.js" }}
+{{- $envio = "https://cloudflareinsights.com/cdn-cgi/rum" }}
+{{- end }}
+<meta http-equiv="Content-Security-Policy" content="{{ printf "default-src 'none'; script-src %s; style-src 'self'; img-src 'self'; font-src 'self'; connect-src %s; base-uri 'self'; form-action 'none'" $script $envio | safeHTMLAttr }}">
 {{- end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>

@@ -11,6 +11,8 @@ chamada = "Fundado em 10 de maio de 2016"
 # Pasta dentro de data/ com as estatísticas. Sem dados, a página mostra o texto de content/estatisticas/_index.md.
 estatisticas = "publicado"
 instagram = "https://www.instagram.com/renovacaofa"
+# Medição de visitas (Cloudflare Web Analytics). É o identificador público do site, não uma senha. Vazio desliga.
+medicao = "67bf161f7e0f468e89189dbf1972fc78"
 
 # Preencher. "endereco" e "mapa" são opcionais.
 [params.agenda]
