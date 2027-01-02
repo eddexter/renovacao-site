@@ -28,7 +28,7 @@ jobs:
           tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP" hugo
       - name: Build
         run: |
-          "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out/renovacao-site
+          "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out
       - name: HTML e links
         run: go run github.com/wjdp/htmltest@v0.17.0
       # Repete com os dados fictícios, para conferir a página de estatísticas preenchida.
@@ -37,5 +37,5 @@ jobs:
           HUGO_PARAMS_ESTATISTICAS: exemplo
         run: |
           rm -rf out
-          "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out/renovacao-site
+          "$RUNNER_TEMP/hugo" --gc --minify --panicOnWarning --destination out
           go run github.com/wjdp/htmltest@v0.17.0
